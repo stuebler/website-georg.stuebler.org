@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+       <loc>https://georg.stuebler.org/</loc>
+  </url>
+  <url>
+       <loc>https://georg.stuebler.org/ueber-mich/</loc>
+  </url>
+  <url>
+       <loc>https://georg.stuebler.org/projekte/</loc>
+  </url>
+  <url>
+       <loc>https://georg.stuebler.org/fotografie/</loc>
+  </url>
+  <url>
+       <loc>https://georg.stuebler.org/projekte/openwebrx/</loc>
+  </url>
+  <url>
+       <loc>https://georg.stuebler.org/projekte/satdump/</loc>
+  </url>
+</urlset>
